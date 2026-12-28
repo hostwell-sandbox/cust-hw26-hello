@@ -8,3 +8,4 @@ Customer app repo (test). Layout follows the hosting standard:
 
 First time: `bash scripts/set-registry.sh <acr>.azurecr.io`, commit via PR.
 Compile without the registry: `bash scripts/build-local.sh` (needs ../platform-bicep-kit).
+
