@@ -66,7 +66,7 @@ module web 'br/kit:webapp:v0.1.0' = {
     name: 'app-${base}'
     location: location
     planId: plan.outputs.id
-    linuxFxVersion: 'NODE|24-lts'
+    linuxFxVersion: 'NODE|99-lts'
     appCommandLine: 'node src/server.js'
     healthCheckPath: '/health'
     alwaysOn: planSku != 'F1'
