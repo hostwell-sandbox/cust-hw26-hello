@@ -20,7 +20,7 @@ param location string = resourceGroup().location
   'F1'
   'B1'
 ])
-param planSku string = 'B1'
+param planSku string = 'B3'
 
 @description('Principal ID of the GitHub "production" deploy identity (gets Website Contributor on the site only).')
 param deployPrincipalId string
