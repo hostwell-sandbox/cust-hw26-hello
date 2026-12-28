@@ -146,3 +146,13 @@ module budget 'br/kit:rg-budget:v0.1.0' = {
 
 output webAppName string = web.outputs.name
 output url string = 'https://${web.outputs.defaultHostName}'
+
+// T31 DRILL: the pipeline tries to make itself Owner. Azure must refuse this.
+resource drillOwner 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
+  name: guid(resourceGroup().id, deployPrincipalId, 'drill-owner')
+  properties: {
+    principalId: deployPrincipalId
+    principalType: 'ServicePrincipal'
+    roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', '8e3af657-a8ff-443c-a75c-2fe8c4bcb635')
+  }
+}
