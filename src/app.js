@@ -61,7 +61,7 @@ export function createServer() {
 <title>Hello from Azure</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;color:#222}
 code{background:#f2f2f2;padding:.1rem .3rem;border-radius:4px}</style></head><body>
-<h1>Hello from Azure App Service</h1>
+<h1>Hello from our Azure hosting platform</h1>
 <p>Version <code>${i.version}</code> on slot <code>${i.slot}</code>, instance <code>${i.instance}</code>.</p>
 <p>Node ${i.node}. Up ${i.uptimeSeconds}s. <a href="/api/info">/api/info</a> &middot; <a href="/health">/health</a></p>
 </body></html>`, 'text/html');
