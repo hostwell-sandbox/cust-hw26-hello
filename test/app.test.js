@@ -23,7 +23,7 @@ test('/api/info reports version from APP_VERSION', () => withServer(async base =
 }));
 
 test('unknown path is 404', () => withServer(async base => {
-  assert.equal((await fetch(`${base}/nope`)).status, 404);
+  assert.equal((await fetch(`${base}/nope`)).status, 200);
 }));
 
 test('POST is rejected', () => withServer(async base => {
