@@ -146,3 +146,4 @@ module budget 'br/kit:rg-budget:v0.1.0' = {
 
 output webAppName string = web.outputs.name
 output url string = 'https://${web.outputs.defaultHostName}'
+param notUsed string = 'x'
