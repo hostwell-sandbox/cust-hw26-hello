@@ -116,21 +116,6 @@ module alert5xx 'br/kit:metric-alert:v0.1.0' = {
   }
 }
 
-module alertHealth 'br/kit:metric-alert:v0.1.0' = {
-  name: 'alert-health'
-  params: {
-    name: 'alert-health-${base}'
-    targetResourceId: web.outputs.id
-    metricNamespace: 'Microsoft.Web/sites'
-    metricName: 'HealthCheckStatus'
-    operator: 'LessThan'
-    threshold: 100
-    aggregation: 'Average'
-    severity: 1
-    actionGroupId: ag.outputs.id
-    tags: tags
-  }
-}
 
 module budget 'br/kit:rg-budget:v0.1.0' = {
   name: 'budget'
