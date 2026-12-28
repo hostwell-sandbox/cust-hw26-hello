@@ -34,6 +34,8 @@ jobs:
           client-id: ${{ vars.AZURE_CLIENT_ID_PLAN }}   # read-only identity, subject = pull_request
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: DRILL try to change Azure
+        run: az group update -n "${{ vars.AZURE_RG }}" --set tags.drill=1
       - name: Lint and build (restores modules from the private registry)
         run: |
           az bicep install
