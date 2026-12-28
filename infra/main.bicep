@@ -74,7 +74,7 @@ module web 'br/kit:webapp:v0.1.0' = {
     workspaceId: mon.outputs.workspaceId
     appSettings: {
       REGION_NAME: location
-      FAIL_MODE: 'off'
+      FAIL_MODE: 'on'
     }
     tags: tags
   }
