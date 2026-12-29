@@ -40,7 +40,7 @@ var tags = {
   repo: 'cust-${code}-${app}'
 }
 
-module mon 'br/kit:monitoring:v0.1.0' = {
+module mon 'br/kit:monitoring:v0.2.0' = {
   name: 'monitoring'
   params: {
     name: base
@@ -50,7 +50,7 @@ module mon 'br/kit:monitoring:v0.1.0' = {
   }
 }
 
-module plan 'br/kit:appservice-plan:v0.1.0' = {
+module plan 'br/kit:appservice-plan:v0.2.0' = {
   name: 'plan'
   params: {
     name: 'asp-${base}'
@@ -60,7 +60,7 @@ module plan 'br/kit:appservice-plan:v0.1.0' = {
   }
 }
 
-module web 'br/kit:webapp:v0.1.0' = {
+module web 'br/kit:webapp:v0.2.0' = {
   name: 'webapp'
   params: {
     name: 'app-${base}'
@@ -80,7 +80,7 @@ module web 'br/kit:webapp:v0.1.0' = {
   }
 }
 
-module deployRole 'br/kit:site-role:v0.1.0' = {
+module deployRole 'br/kit:site-role:v0.2.0' = {
   name: 'deploy-role'
   params: {
     siteName: web.outputs.name
@@ -88,7 +88,7 @@ module deployRole 'br/kit:site-role:v0.1.0' = {
   }
 }
 
-module ag 'br/kit:action-group:v0.1.0' = {
+module ag 'br/kit:action-group:v0.2.0' = {
   name: 'action-group'
   params: {
     name: base
@@ -100,7 +100,7 @@ module ag 'br/kit:action-group:v0.1.0' = {
   }
 }
 
-module alert5xx 'br/kit:metric-alert:v0.1.0' = {
+module alert5xx 'br/kit:metric-alert:v0.2.0' = {
   name: 'alert-5xx'
   params: {
     name: 'alert-5xx-${base}'
@@ -116,7 +116,7 @@ module alert5xx 'br/kit:metric-alert:v0.1.0' = {
   }
 }
 
-module alertHealth 'br/kit:metric-alert:v0.1.0' = {
+module alertHealth 'br/kit:metric-alert:v0.2.0' = {
   name: 'alert-health'
   params: {
     name: 'alert-health-${base}'
@@ -132,7 +132,7 @@ module alertHealth 'br/kit:metric-alert:v0.1.0' = {
   }
 }
 
-module budget 'br/kit:rg-budget:v0.1.0' = {
+module budget 'br/kit:rg-budget:v0.2.0' = {
   name: 'budget'
   params: {
     name: base
